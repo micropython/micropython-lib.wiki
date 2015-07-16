@@ -10,5 +10,5 @@ When porting a module from CPython or other 3rd-party source:
 
 1. Start with committing 3rd-party source as-is, clearly stating in commit message from where it was taken (exact version, preferrably with URL to tarball, or VCS revision, preferrably with URL to it).
 2. Follow up with your changes as a next commit.
-3. When doing your changes, the criteria should be minimizing size of diff. Change as few lines as possible, within lines, don't change more chars than needed. Prefer commenting out to removal of lines. Don't fix typos, etc. - if you want them to be fixed, submit patches directly to upstream.
-4. Prefer taking (and porting) test from CPython rather than duplicate effort and making your own. 
+3. When making your changes, the criteria should be minimizing size of a diff. Change as few lines as possible, within lines, don't change more chars than needed. Prefer commenting out to removal of lines. Don't fix typos, formatting, etc. - if you want them to be fixed, submit patches directly to upstream.
+4. Prefer taking (and porting) tests from CPython rather than duplicating effort and making your own. 
