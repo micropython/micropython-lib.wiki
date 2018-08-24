@@ -1,4 +1,4 @@
-This is placeholder for contributor guidelines.
+This is a quick version of contributor guidelines. See also [MicroPython's Contributor Guidelines](https://github.com/pfalcon/micropython/blob/pfalcon/CONTRIBUTING.md) for more info/insight.
 
 1. Golden rule: Please do "git log"/"git log -p" and follow the same approach with your changes. Some specifics:
 2. One changed module/package per commit.
