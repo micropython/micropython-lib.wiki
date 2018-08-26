@@ -9,6 +9,9 @@ As of this writing (6 November 2014) Makefile invokes the system commands `cp`, 
 Until this issue is resolved, the following workaround is available:
  * Use Macports to install the GNU coreutils:
 `sudo port install coreutils`
+ * If you are using brew as your package manager you will need coreutils and findutils:
+`brew install coreutils`
+`brew install findutils`
  * Make a copy of `Makefile`, naming it something like `Makefile-osx`,
 and modify this copy of the Makefile to use the GNU versions of the
 utilities you just installed: change `find` to `gfind`, `xargs` to
